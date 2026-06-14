@@ -196,7 +196,7 @@ npm run dev
 Application runs at:
 
 ```text
-http://localhost:5173
+scheme-sathi-qlry8yz6z-khushimittal246-5100s-projects.vercel.app
 ```
 
 ---
