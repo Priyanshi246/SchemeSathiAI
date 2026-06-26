@@ -265,4 +265,4 @@ SchemeSathi AI aims to become India's AI Welfare Officer — a trusted autonomou
 Building the future of accessible governance through Agentic AI.
 
 
-[![Open in Bolt](https://bolt.new/static/open-in-bolt.svg)](https://bolt.new/~/sb1-52nmcvyb)
+
