@@ -1,7 +1,5 @@
 # SchemeSathi AI — Multi-Agent Welfare Navigator
 
-### FAR AWAY 2026 · Agentic & Autonomous Systems Theme · Team BrainBytes
-
 **SchemeSathi AI doesn't just find government schemes. It acts as a personal AI Welfare Officer for every citizen.**
 
 ---
