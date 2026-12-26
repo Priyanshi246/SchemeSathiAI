@@ -258,7 +258,7 @@ User Input:
 
 SchemeSathi AI aims to become India's AI Welfare Officer — a trusted autonomous assistant that ensures every citizen receives the benefits, opportunities, and support they deserve.
 
-### Team BrainBytes
+### Team INVICTUS
 
 Building the future of accessible governance through Agentic AI.
 
